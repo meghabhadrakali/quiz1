@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+</head>
+
+<body class="dashboard">
+
+<div class="dashboard-container">
+
+<h1>🌱 Final Score</h1>
+
+<p id="points"></p>
+
+<p id="badge"></p>
+
+<div class="dashboard-buttons">
+
+<button onclick="restartQuiz()" class="restart-btn">
+🔄 Restart Quiz
+</button>
+
+<button onclick="logout()" class="logout-btn">
+🚪 Logout
+</button>
+
+</div>
+
+</div>
+
+
+<script>
+
+/* Display score */
+
+let score = localStorage.getItem("score");
+
+if(score == null)
+score = 0;
+
+document.getElementById("points").innerHTML =
+"You scored " + score + " out of 200";
+
+
+/* Badge logic */
+
+let badgeText = "";
+
+if(score >= 160)
+badgeText = "🌍 Sustainable Farming Master";
+
+else if(score >= 110)
+badgeText = "🌾 Eco Champion";
+
+else if(score >= 60)
+badgeText = "🚜 Smart Farmer";
+
+else
+badgeText = "🌱 Beginner Farmer";
+
+
+document.getElementById("badge").innerHTML =
+"Badge Earned: " + badgeText;
+
+
+/* Restart button */
+
+function restartQuiz()
+{
+localStorage.removeItem("score");
+
+window.location.href = "quiz.html";
+}
+
+
+/* Logout button */
+
+function logout()
+{
+sessionStorage.clear();
+
+window.location.href = "login.html";
+}
+
+</script>
+
+
+</body>
+</html>
+<!-- Confetti Library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+// Function to launch confetti
+function launchConfetti() {
+    confetti({
+        particleCount: 150,
+        spread: 1000,
+        origin: { y: 0.6}
+    });
+}
+
+// Run confetti when page loads
+window.onload = function() {
+    launchConfetti();
+};
+</script>

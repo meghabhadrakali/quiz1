@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+/* Center everything */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+.card {
+    background: rgba(255, 255, 255, 0);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 20px;
+    width: 350px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+/* Text */
+h1 {
+    margin-bottom: 10px;
+}
+
+#points {
+    font-size: 20px;
+}
+
+#badge {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #e70bc6, #60efff);
+    transition: 1s;
+}
+
+/* Chart */
+.chart {
+    width: 100%;
+    height: 150px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+#bar {
+    width: 60px;
+    height: 0;
+    background: linear-gradient(to top, #43e97b, #f238f9);
+    border-radius: 10px;
+    transition: 1s;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+p{
+    margin:5px 0;
+}
+.dashboard {
+
+height: 100vh;
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+background: linear-gradient(
+135deg,
+#66d77d,
+#308751,
+#013204
+);
+
+font-family: Arial;
+
+}
+
+
+.dashboard-container {
+
+background: white;
+
+padding: 40px;
+
+border-radius: 20px;
+
+text-align: center;
+
+width: 400px;
+
+box-shadow: 0px 8px 25px rgba(0,0,0,0.25);
+
+}
+
+
+/* Buttons layout */
+
+.dashboard-buttons {
+
+display: flex;
+
+justify-content: center;
+
+gap: 20px;
+
+margin-top: 20px;
+
+}
+
+
+/* Restart button */
+
+.restart-btn {
+
+background: #42ac55;
+
+color: rgb(9, 49, 3);
+
+padding: 12px 25px;
+
+border: none;
+
+border-radius: 10px;
+
+cursor: pointer;
+
+}
+
+
+/* Logout button */
+
+.logout-btn {
+
+background: #166534;
+
+color: white;
+
+padding: 12px 25px;
+
+border: none;
+
+border-radius: 10px;
+
+cursor: pointer;
+
+}
+
+
+/* Hover effects */
+
+.restart-btn:hover,
+.logout-btn:hover {
+
+transform: scale(1.08);
+
+}
+/* ===== Popup overlay ===== */
+
+.popup-overlay {
+
+position: fixed;
+
+top: 0;
+
+left: 0;
+
+width: 100%;
+
+height: 100%;
+
+background: rgba(0,0,0,0.5);
+
+display: flex;
+
+justify-content: center;
+
+align-items: center;
+
+}
+
